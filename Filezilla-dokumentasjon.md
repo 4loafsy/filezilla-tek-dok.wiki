@@ -12,6 +12,8 @@ _Deretter så skal du velge hvilken versjon som passer til deg, enten Client ell
 
 _Velg hvilken OS (Operating System) som du har._
 
+![Filezilla download site](![]()
+
 #### Installasjon
 
 #### Bruk
