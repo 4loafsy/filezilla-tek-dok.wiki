@@ -9,10 +9,11 @@ _Trykk på linken under
 - [Link til Filezilla:](https://filezilla-project.org/)
 
 _Deretter så skal du velge hvilken versjon som passer til deg, enten Client eller Server._
-![Filezilla download site](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fkinsta.com%2Fwp-content%2Fuploads%2F2021%2F12%2Fdownload-filezilla-1024x788.png&f=1&nofb=1&ipt=a5dfbfb8630688289b8f25088f0ad3c21f13e440590a07b5743cc3775c201ea7)
+![Filezilla option site](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fkinsta.com%2Fwp-content%2Fuploads%2F2021%2F12%2Fdownload-filezilla-1024x788.png&f=1&nofb=1&ipt=a5dfbfb8630688289b8f25088f0ad3c21f13e440590a07b5743cc3775c201ea7)
 
 _Velg hvilken OS (Operating System) som du har._
-!
+![Filezilla download site](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.hostinger.com%2Ftutorials%2Fwp-content%2Fuploads%2Fsites%2F2%2F2024%2F03%2Ffilezilla-download-page-1024x600.png&f=1&nofb=1&ipt=d084b1c69b3e83b7aa69e7bbbc4fe327a2aeef6e1e7ac5218dfeb4f191b85856)
+
 #### Installasjon
 
 #### Bruk
