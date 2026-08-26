@@ -9,6 +9,7 @@ _Trykk på linken under
 - [Link til Filezilla:](https://filezilla-project.org/)
 
 _Deretter så skal du velge hvilken versjon som passer til deg, enten Client eller Server._
+
 _Velg hvilken OS (Operating System) som du har._
 
 #### Installasjon
