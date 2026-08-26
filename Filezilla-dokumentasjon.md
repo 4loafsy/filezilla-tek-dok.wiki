@@ -6,7 +6,7 @@
 
 _Filezilla har sin offisiel nettside som du kan gå til via denne linken under._
 _Trykk på linken under
-- [Link til Filezilla:(]https://filezilla-project.org/)
+- [Link til Filezilla:](https://filezilla-project.org/)
 Deretter 
 
 
