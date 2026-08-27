@@ -5,7 +5,9 @@
 #### Sikker nedlasting
 
 _Filezilla har sin offisiel nettside som du kan gå til via denne linken under._
-_Trykk på linken under
+
+_Trykk på linken under_
+
 - [Link til Filezilla:](https://filezilla-project.org/)
 
 _Deretter så skal du velge hvilken versjon som passer til deg, enten Client eller Server._
@@ -21,9 +23,9 @@ _Etter Filezilla er ferdig å laste ned så går du inn i file explorer og finne
 
 #### Bruk
 
-_ Når programmet åpnes så blir skjermen delt i 2, venstre viser PC-en og høyre viser serveren._
+_Når programmet åpnes så blir skjermen delt i 2, venstre viser PC-en og høyre viser serveren._
 
-_ Øverst i programmet ditt så kan du se fire tomme felter.
+_Øverst i programmet ditt så kan du se fire tomme felter._
 
 - Vert
 - Brukernavn
@@ -32,7 +34,7 @@ _ Øverst i programmet ditt så kan du se fire tomme felter.
 
 ### Slik sender du filer.
 
-_ Når du har koblet til, så er serveren opp på høyre side.
+_Når du har koblet til, så er serveren opp på høyre side._
 
 - Finn filene på venstre side. (Din PC.)
 - Klikk og dra dem til høyre (Server.)
