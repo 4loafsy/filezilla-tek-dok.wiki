@@ -21,9 +21,9 @@ _Etter Filezilla er ferdig å laste ned så går du inn i file explorer og finne
 
 #### Bruk
 
-_Når programmet åpnes så blir skjermen delt i 2, venstre viser PC-en og høyre viser serveren._
+_ Når programmet åpnes så blir skjermen delt i 2, venstre viser PC-en og høyre viser serveren._
 
-_Øvrtst i programmet ditt så kan du se fire tomme felter.
+_ Øverst i programmet ditt så kan du se fire tomme felter.
 
 - Vert
 - Brukernavn
@@ -32,7 +32,7 @@ _Øvrtst i programmet ditt så kan du se fire tomme felter.
 
 ### Slik sender du filer.
 
-_Når du har koblet til, så er serveren opp på høyre side.
+_ Når du har koblet til, så er serveren opp på høyre side.
 
 - Finn filene på venstre side. (Din PC.)
 - Klikk og dra dem til høyre (Server.)
